@@ -1,4 +1,4 @@
-# Sharwari Patil | Cloud & Python Developer
+# Sharwari Patil |  Python Developer
 
 **B.Tech Computer Science & Engineering @ DBATU | chandrapur, Maharashtra**
 **Portfolio:** https://sharvari1905.github.io/waves/ | **Email:** patilsharvari713@gmail.com | **LinkedIn:** linkedin.com/in/sharvari-patil | **GitHub:** github.com/sharvari1905
@@ -6,13 +6,16 @@
 ---
 
 ### Summary
-Computer Science undergraduate specializing in Cloud Computing and Python Development. Passionate about building scalable, cloud-native applications and deploying efficient solutions on AWS. Seeking Work-From-Home internship opportunities in Cloud Computing and Python Development.
-
+Computer Science undergraduate with hands-on experience in Python application development, data processing, and data analysis. Skilled in building Python-based applications using Pandas, Matplotlib, SQLite, and Streamlit. Developed projects involving PDF parsing, ATS resume analysis, document processing, database management, and dashboard visualization. Familiar with NLP, REST APIs, and Google Gemini API. Interested in Python Development, Data Programming, and building practical software solutions.
 ### Technical Skills
-- **Languages:** Python, HTML5, CSS3, JavaScript, SQL
-- **Cloud & DevOps:** AWS (S3, EC2 Basics, IAM), Git, GitHub, GitHub Pages
-- **Tools:** VS Code, MySQL, Figma
-- **Coursework:** Data Structures, OOPs, DBMS, Operating Systems, Cloud Fundamentals
+
+• Programming Languages: Python, SQL, HTML5, CSS3, JavaScript
+• Data Analysis: Pandas, Matplotlib, Data Processing, Data Visualization
+• Databases: SQLite, MySQL
+• Tools & Frameworks: Streamlit, PyPDF2, Git, GitHub, VS Code
+• APIs: REST APIs, Google Gemini API
+• Additional Skills: NLP, PDF/TXT Parsing, Application Development, Debugging
+• Cloud Fundamentals: AWS (S3, EC2 Basics, IAM)
 
 ### Featured Projects
 
@@ -34,10 +37,10 @@ Live Code: https://github.com/sharvari1905/AI_RESUME_ANALYZER
 - **Tech Stack:** Python, SQL, AWS
 Live Code: https://github.com/sharvari1905/EXPENSE_TRACKER
 ### Education
-**Dr. Babasaheb Ambedkar Technological University (DBATU)** - B.Tech in CSE | 2024 - 2027
+B.Tech – Computer Science (2024–2027)
+Rajiv Gandhi College of Engineering, Research and Technology, Chandrapur
 
-### Availability
-Open for: Cloud Computing Internships (WFH), Python Development Internships, Freelance Web Development Projects.
+##Certifications
+• Python Essentials 1 – Cisco Networking Academy
+• Deloitte Data Analytics Job Simulation – Forage
 
----
-Last Updated: August 2026
